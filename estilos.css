@@ -1,0 +1,373 @@
+#parrafo1 {
+    color: brown;
+    /*Color de texto*/
+    font-weight: bold;
+    /*Ancho de texto*/
+    text-align: right;
+    /*Alineado derecha*/
+}
+
+#parrafo2 {
+    color: green;
+    font-weight: light;
+    text-align: center;
+}
+
+#parrafo3 {
+    color: blue;
+    text-transform: uppercase;
+    /*Mayúscula*/
+    text-align: justify;
+}
+
+.ClaseParrafos {
+    background-color: burlywood;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding: 20px;
+}
+
+#div1 {
+    background-color: burlywood;
+    margin: 20px;
+}
+
+#div2 {
+    background-color: burlywood;
+    margin-left: 20px;
+}
+
+#div3 {
+    background-color: burlywood;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+#div4 {
+    background-color: burlywood;
+    margin: 40px;
+    padding: 20px;
+}
+
+#div5 {
+    background-color: burlywood;
+    margin: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#cabecera {
+
+    background-color: #EEEEEE;
+    padding: 10px;
+    /*margen-interno*/
+    color: #539cdc;
+}
+
+#menu {
+    background-color: #337AB7;
+    padding: 10px;
+    margin-bottom: 5px;
+    /*margen abajo*/
+}
+
+a.item_menu {
+    color: white;
+    /*Color de texto*/
+    text-decoration: none;
+    /*Quitar subrayado*/
+    padding-top: 10px;
+    /*arriba*/
+    padding-bottom: 10px;
+    /*abajo*/
+    padding-left: 5px;
+    /*izq*/
+    padding-right: 5px;
+    /*der*/
+}
+
+a.item_menu:hover {
+    background-color: #539cdc;
+    /*Color de fondo*/
+}
+
+#img1{
+    border: 5px solid black;
+    width: 30%;
+}
+#img2{
+    width: 30%;
+    border-radius: 5%;
+    border: 2px solid gray;
+}
+#img3{
+    width: 30%;
+    opacity: 0.5;
+}
+#img3:hover{
+    opacity: 1;
+    width: 32%;
+}
+
+#img3:hover {
+    opacity: 1;
+    width: 22%;
+}
+
+#fondo_color {
+    background-color: rgb(172, 241, 246);
+    height: 1500px;
+    width: 100%;
+    z-index: -1;
+    position: absolute;
+}
+
+#fondo_imagen {
+    background-image: url(rdr2.jpg);
+    height: 1500px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    opacity: 0.5;
+    z-index: -1;
+    position: absolute;
+}
+
+#fondo_fijo {
+    background-image: url(https://bushop.com/ecuador/wp-content/uploads/sites/5/2020/08/volcan-mas-alto-del-mundo.jpg);
+    height: 1500px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    opacity: 0.5;
+    z-index: -1;
+    position: absolute;
+}
+
+/* Dropdown------------------ */
+/* Contenedor de dropdown */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Menú desplegable (oculto por decto) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+/* Opciones dentro del dropdown*/
+.dropdown-content a {
+    color: #333;
+    display: none;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+/* Efecto al pasar el ratón sobre una opción */
+.dropdown-content a:hover {
+    background-color: #337AB7;
+    color: white;
+}
+
+/* Mostrar el menú al pasar el mouse el contenedor*/
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Cambiar el color del botón al psar el mouse */
+.dropdown:hover .dropbtn {
+    background-color: #2980b9;
+}
+
+/*FIN DE DROPDOWN*/
+/*Inicio de los contenedores*/
+.contenedor {
+    display: flex;
+}
+
+.div_izquierda {
+    width: 50%;
+    /* Ambos divs ocuparán el 50% del abcgi del contenedor*/
+    height: 400px;
+    background-color: greenyellow;
+    margin-right: 10px;
+}
+
+.div_derecha {
+    width: 50%;
+    background-color: aqua;
+}
+
+/* Fin de los contenedores */
+/* degradados */
+#deg1 {
+    height: 200px;
+    background-image: linear-gradient(blue, skyblue);
+}
+
+#deg2 {
+    height: 200px;
+    background-image: linear-gradient(blue, white, green);
+}
+
+#deg3 {
+    height: 200px;
+    background-image: linear-gradient(to right, green, yellow, red);
+}
+
+@font-face {
+    font-family: 'Instagram';
+    src: url('Instagram.ttf') format('truetype');
+    font-style: normal;
+    font-weight: normal;
+}
+
+#deg4 {
+    font-family: Instagram;
+    font-size: 80px;
+    text-align: center;
+    color: white;
+    height: 400px;
+    background-image: linear-gradient(to right, #523fcf, #af289d, #e8223c, #f6ba50);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+/* fin de degradados*/
+
+#footer {
+    background-color: #337AB7;
+    color: white;
+    padding: 10px;
+    box-shadow: 10px 5px 5px gray;
+    /*Sombra*/
+    font-size: small;
+    /*Tamaño: pequeña*/
+}
+#transicion{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    transition: width 1s;
+}
+#transicion:hover{
+    width: 200px;
+}
+#animacion{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    animation-name: ejemplo1;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+@keyframes ejemplo1{
+    form{background-color: blue;}
+    to{background-color: red;}
+}
+#animacion2{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    animation-name: ejemplo2;
+    animation-duration: 3s;
+    position: relative;
+    animation-iteration-count: infinite;       
+}
+@keyframes ejemplo2 {
+    0%{left: 0px; top:0px;}
+    25%{left: 200px; top: 0px;}
+    50%{left: 200px; top: 200px;}
+    75%{left: 0px; top: 200px;}
+    100%{left: 200px; top: 200px;}
+    
+}
+form {
+  background-color: white;
+  display: inline-block;
+  padding: 20px 40px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+  text-align: left;
+}
+/* Estilos de los labels */
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: black;
+  font-size: 14px;
+}
+
+/* Campos de texto */
+input[type="text"],
+input[type="number"],
+input[type="email"] {
+  width: 250px;
+  padding: 5px;
+  margin: 5px;
+  border: 1px solid #000;
+  border-radius: 4px;
+  font-size: 14px;
+  color: blue;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+}
+
+
+/* Botones */
+.botones {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.enviar,
+.borrar {
+  padding: 5px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.enviar {
+  background-color: #4CAF50;
+}
+
+.borrar {
+  background-color: #d9534f;
+}
+
+/* Hover (color más claro) */
+.enviar:hover {
+  background-color: #66bb6a;
+}
+
+.borrar:hover {
+  background-color: #e57373;
+}
